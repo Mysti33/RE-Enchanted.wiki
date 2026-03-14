@@ -26,8 +26,10 @@
 ### Pickaxes
 - [Thermal](Thermal)
 - [Vein Miner](Vein-Miner)
-- [Tree Feller](Tree-Feller)
 - [Excavator](Excavator)
+
+### Axes
+- [Tree Feller](Tree-Feller)
 
 ### Farming / Utility
 - [AutoReplant](AutoReplant)
