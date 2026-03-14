@@ -68,6 +68,7 @@ You can browse enchantments by equipment type:
 - Boots
 - Weapons
 - Pickaxes
+- Axes
 - Utility
 
 See the full list here:
