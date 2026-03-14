@@ -57,7 +57,6 @@ RE:Enchanted is designed to work alongside most modpacks and vanilla gameplay wi
 
 - [Enchantments](Enchantments.md)
 - [Installation](Installation.md)
-- [Configuration](Configuration.md)
 - [FAQ](FAQ.md)
 
 ---
