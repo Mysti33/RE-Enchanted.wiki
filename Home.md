@@ -84,4 +84,4 @@ If you encounter a bug or have a suggestion, please open an issue on the GitHub 
 
 ## 📜 License
 
-This project is open source. Please check the **LICENSE** file in the repository for details.
+This project is open source. Please check the **MIT** file in the repository for details.
