@@ -1,21 +1,53 @@
 # Enchantments
 
-This page lists all enchantments currently available in RE:Enchanted.
+This page lists all enchantments added by **RE:Enchanted**.
 
-| Enchantment | Page |
-|-------------|------|
-| Magnetic | [Magnetic](enchantments/Magnetic.md) |
-| Photosynthesis | [Photosynthesis](enchantments/Photosynthesis.md) |
-| Impact | [Impact](enchantments/Impact.md) |
-| Venomous | [Venomous](enchantments/Venomous.md) |
-| Thermal | [Thermal](enchantments/Thermal.md) |
-| Vein Miner | [Vein Miner](enchantments/Vein_Miner.md) |
-| Tree Feller | [Tree Feller](enchantments/Tree_Feller.md) |
-| AutoReplant | [AutoReplant](enchantments/AutoReplant.md) |
-| Step Assist | [Step Assist](enchantments/Step_Assist.md) |
-| Night Vision | [Night Vision](enchantments/Night_Vision.md) |
-| Super Jump | [Super Jump](enchantments/Super_Jump.md) |
-| Excavator | [Excavator](enchantments/Excavator.md) |
-| Shockwave | [Shockwave](enchantments/Shockwave.md) |
-| Fire Walker | [Fire Walker](enchantments/Fire_Walker.md) |
-| Vampiric | [Vampiric](enchantments/Vampiric.md) |
+---
+
+# Helmet
+
+| Enchantment | Description |
+|-------------|-------------|
+| [Magnetic](Magnetic) | Bring nearby items to the player. |
+| [Night Vision](Night-Vision) | Gives the player night vision when wearing the helmet. |
+
+---
+
+# Boots
+
+| Enchantment | Description |
+|-------------|-------------|
+| [Step Assist](Step-Assist) | Automatically climb 1-block heights. |
+| [Super Jump](Super-Jump) | Increases jump height. |
+| [Fire Walker](Fire-Walker) | Temporarily creates netherrack when walking on lava. |
+
+---
+
+# Weapons
+
+| Enchantment | Description |
+|-------------|-------------|
+| [Impact](Impact) | Adds extra weapon power inspired by the density mechanic. |
+| [Venomous](Venomous) | Applies poison to targets when hit. |
+| [Shockwave](Shockwave) | Creates a damaging shockwave around the target. |
+| [Vampiric](Vampiric) | Regenerates health when dealing damage. |
+
+---
+
+# Pickaxes
+
+| Enchantment | Description |
+|-------------|-------------|
+| [Thermal](Thermal) | Automatically smelts iron and gold ores. |
+| [Vein Miner](Vein-Miner) | Mines an entire ore vein. |
+| [Tree Feller](Tree-Feller) | Breaks multiple logs at once. |
+| [Excavator](Excavator) | Mines a large area with a pickaxe. |
+
+---
+
+# Farming / Utility
+
+| Enchantment | Description |
+|-------------|-------------|
+| [AutoReplant](AutoReplant) | Automatically replants crops. |
+| [Photosynthesis](Photosynthesis) | Repairs items in sunlight similarly to Mending. |
