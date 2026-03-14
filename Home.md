@@ -55,7 +55,7 @@ RE:Enchanted is designed to work alongside most modpacks and vanilla gameplay wi
 
 ## 📚 Wiki Pages
 
-- [Enchantments](Enchantments.md)
+- [Enchantments](https://github.com/Mysti33/RE-Enchanted/wiki/Enchantments)
 - [Installation](Installation.md)
 - [FAQ](FAQ.md)
 
