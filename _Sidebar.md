@@ -1,7 +1,8 @@
 # RE:Enchanted Wiki
 
-- [Home](Home)
-- [Installation](https://github.com/Mysti33/RE-Enchanted/wiki/Installation.md)
+## - [Home](Home)
+## - [Installation](https://github.com/Mysti33/RE-Enchanted/wiki/Installation.md)
+## - [FAQ](https://github.com/Mysti33/RE-Enchanted/wiki/FAQ.md)
 
 ---
 
