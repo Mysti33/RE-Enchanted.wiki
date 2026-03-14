@@ -1,6 +1,7 @@
 # RE:Enchanted Wiki
 
 - [Home](Home)
+- [Installation](Installation)
 
 ---
 
