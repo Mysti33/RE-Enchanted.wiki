@@ -61,6 +61,20 @@ RE:Enchanted is designed to work alongside most modpacks and vanilla gameplay wi
 - [FAQ](FAQ.md)
 
 ---
+## 📖 Enchantments
+
+You can browse enchantments by equipment type:
+
+- Helmet
+- Boots
+- Weapons
+- Pickaxes
+- Utility
+
+See the full list here:
+
+➡ **[Enchantments](Enchantments)**
+---
 
 ## 🐛 Issues & Suggestions
 
